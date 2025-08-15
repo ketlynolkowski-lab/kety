@@ -16,7 +16,7 @@
     <section class="chamada">
         <div class="chamada-texto">
             <h1>CORRA</h1>
-            <p>#homem-aranha</p>
+            <p>#corra</p>
         </div>
 
         <div>
